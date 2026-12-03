@@ -469,9 +469,44 @@ LEXICON a3
 +A+Superl+Pl+All:%>i5mmile K ;
 +A+Superl+Pl+Ade:%>i5mmil^A K ;
 
+LEXICON a_lu 
+!! **LEXICON @LEXNAME@** k
++A+Sg+Nom: R ;
++A+Sg+Gen:%>heen R ;
+
++A+Sg+Nom: K ; 
++A+Sg+Gen:^HMETA%>heen K ; 
++A+Sg+Par:%>tt^A K ; 
++A+Sg+Ill:^HMETA%>heesheen K ;  
++A+Sg+Ine:^HMETA%>heess^A K ;       
++A+Sg+Ela:^HMETA%>heest^A K ;      
++A+Sg+All:^HMETA%>heele K ;         
++A+Sg+Ade:^HMETA%>heel^A K ;      
++A+Sg+Abl:^HMETA%>heelt^A K ;       
++A+Sg+Tra:^HMETA%>heeksi K ;        
++A+Sg+Ess:^HMETA%>heen^A K ;    
+
++A+Pl+Nom:^HMETA%>heet K ; 
++A+Pl+Gen:^HMETA%>heitten K ; 
++A+Pl+Par:^HMETA%>heit^A K ; !tervetulheitä?! ^HMETA%>heess^A K ; 
++A+Pl+Ill:^HMETA%>heishiin K ;  
+
++A+Pl+Ine:^HMETA%>heiss^A K ;  
++A+Pl+Ela:^HMETA%>heist^A K ;
++A+Pl+All:^HMETA%>heile K ; 
++A+Pl+Ade:^HMETA%>heil^A K ; 
++A+Pl+Abl:^HMETA%>heilt^A K ; 
++A+Pl+Tra:^HMETA%>heiksi K ; 
++A+Pl+Ess:^HMETA%>hein^A K ; 
+
++A+Comp+Sg+Nom:^HMETA%>heempi K ;
++A+Comp+Pl+Nom:^HMETA%>heemat K ;
++A+Superl+Sg+Nom:^HMETA%>hein K ;
++A+Superl+Pl+Nom:^HMETA%>heim^At K ;
+
+
 LEXICON a3_ttu 
-!! **LEXICON @LEXNAME@** kamala gets +A and points to x3
-!! **LEXICON @LEXNAME@** kamala gets +A and points to x3
+!! **LEXICON @LEXNAME@** k
 +A+Sg+Nom:^E2I R ;
 +A+Sg+Gen:^WG%>n R ;
 +A: x3_sg ; 
