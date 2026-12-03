@@ -654,10 +654,10 @@ ADD:msyn-agr-sg2-sg1 &msyn-agr-sg2-sg1 TARGET ("mie" Pron Pers Sg Nom) IF (*1 (V
 	
 ADDRELATION:msyn-agr-sg2-sg1 ($2 LEFT) (V &msyn-agr-sg2-sg1) TO (*-1 (Pron &msyn-agr-sg2-sg1));
 
-	#$ Mie tulet.
-	#$ Mie nyt tulet.
-	#% Mie tulen.
-	
+	#% Mie tulet.
+	#% Mie nyt tulet.
+	#$ Mie tulen.
+	#$ Mie menen ja sie tulet.
 
 #!!  **Agreement rule:** msyn-agr-sg3-sg1
 ADD:msyn-agr-sg3-sg1 &msyn-agr-sg3-sg1 TARGET (V Act Sg3) IF
@@ -668,13 +668,14 @@ ADD:msyn-agr-sg3-sg1 &msyn-agr-sg3-sg1 TARGET ("mie" Pron Pers Sg Nom) IF (*1 (V
 	
 ADDRELATION:msyn-agr-sg3-sg1 ($2 LEFT) (V &msyn-agr-sg3-sg1) TO (*-1 (Pron &msyn-agr-sg3-sg1));
 
-	#$ Mie tullee.
-	#$ Mie nyt tullee.
-	#% Mie tulen.
+	#% Mie tullee.
+	#% Mie nyt tullee.
+	#$ Mie tulen.
+	#$ Mie sanon: Hään tullee.
 
 
 
-#!!  **Agreement rule:** msyn-agr-pl1-sg1
+#!!  **Agreement rule:** msyn-agr-pl1-sg1 !OBS Funkar ej!
 ADD:msyn-agr-pl1-sg1 &msyn-agr-pl1-sg1 TARGET (V Act Pl1) IF
 	(*-1 ("mie" Pron Pers Sg Nom) BARRIER VFIN OR SGNOM OR S-BOUNDARY LINK NEGATE -1 ("ja") LINK -1 (Pron Pers Nom) OR (N Nom) );
 COPY:msyn-agr-pl1-sg1 (Sg1 SUGGEST) EXCEPT (Pl1) TARGET &msyn-agr-pl1-sg1;
@@ -682,10 +683,10 @@ COPY:msyn-agr-pl1-sg1 (Sg1 SUGGEST) EXCEPT (Pl1) TARGET &msyn-agr-pl1-sg1;
 ADD:msyn-agr-pl1-sg1 &msyn-agr-pl1-sg1 TARGET ("mie" Pron Pers Sg Nom) IF (*1 (V &msyn-agr-pl1-sg1) BARRIER VFIN OR SGNOM OR S-BOUNDARY);
 	
 ADDRELATION:msyn-agr-pl1-sg1 ($2 LEFT) (V &msyn-agr-pl1-sg1) TO (*-1 (Pron &msyn-agr-pl1-sg1));
-	#% Hään ja mie menemä.
-	#$ Mie tulema.
-	#$ Mie nyt tulema.
-	#% Mie tulen.
+	#$ Hään ja mie menemä. !OBS Funkar ej!
+	#% Mie tulema.
+	#% Mie nyt tulema.
+	#$ Mie tulen.
 
 #!!  **Agreement rule:** msyn-agr-pl2-sg1
 ADD:msyn-agr-pl2-sg1 &msyn-agr-pl2-sg1 TARGET (V Act Pl2) IF
@@ -696,9 +697,9 @@ ADD:msyn-agr-pl2-sg1 &msyn-agr-pl2-sg1 TARGET ("mie" Pron Pers Sg Nom) IF (*1 (V
 	
 ADDRELATION:msyn-agr-pl2-sg1 ($2 LEFT) (V &msyn-agr-pl2-sg1) TO (*-1 (Pron &msyn-agr-pl2-sg1));
 
-	#$ Mie annatta.
-	#$ Mie nyt annatta.
-	#% Mie tulen.
+	#% Mie annatta.
+	#% Mie nyt annatta.
+	#$ Mie tulen jos tet annatta kirjan mulle. 
 
 #!!  **Agreement rule:** msyn-agr-pl3-sg1
 ADD:msyn-agr-pl3-sg1 &msyn-agr-pl3-sg1 TARGET (V Act Pl3) IF
@@ -711,10 +712,9 @@ ADDRELATION:msyn-agr-pl3-sg1 ($2 LEFT) (V &msyn-agr-pl3-sg1) TO (*-1 (Pron &msyn
 
 	#$ Mie tuleva.
 	#$ Mie nyt tuleva.
-	#% Mie tulen.
 
-	#% Hään ja mie nyt menemä 
-	#$ Hään ja mie nyt menen
+	#$ Hään ja mie nyt menemä.
+	#% Hään ja mie nyt menen.
 
 
 #!! ### Should be Sg2

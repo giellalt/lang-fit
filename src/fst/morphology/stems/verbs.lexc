@@ -4383,6 +4383,8 @@ lennähdellä:lennähde v4_lla_odd ;
 veellä:vee v4_lla_odd ;
 lämmähellä:lämmähe v4_lla_odd ;
 käsitellä:käsitte v4_lla_odd ;
+selvitellä:selvitte v4_lla_odd ;
+selitellä:selitte v4_lla_odd ;
 liiellä:liie v4_lla_even  ;
 leikiellä:leikie v4_lla_odd ;
 pahompiellä:pahompie v4_lla_even  ;

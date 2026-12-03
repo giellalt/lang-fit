@@ -64,7 +64,7 @@ LEXICON a1
 +A+Sg+Gen:^WG%>n R ;  
 +A+Pl+Gen:^WG^IDEL%>i2e n_PxK ; !  also kovien
 +A+Pl+Ill+Err/Orth:^HMETA%>^Vi2hi n_PxK ; !Check should this be Err/Orth?
-+A+Comp:^AE 3comp ; 
++A+Comp:^AE^WG 3comp ; 
 +A+Comp+Pl+Gen:^AE%>mpien K ;
 +A+Comp+Sg+Nom:^AE^WG%>mpi K ;
 +A+Superl: 3sup ; 
