@@ -9521,6 +9521,7 @@ karotti:karotti n5_troppi_even ;
 luotin:luotti 3n_ime ;
 nuotti:nuotti n5_troppi_even ;
 tukkanuotti:tukkanuotti n5_troppi_even ;
+kieli+Err/Lex:language n_nomorph ;
 ruotti+Err/Lex:Swedish n_nomorph ;
 ruotti+Err/Orth:ruotsi n5_troppi_even ;
 ruotti:ruott2i n5_troppi_even ;

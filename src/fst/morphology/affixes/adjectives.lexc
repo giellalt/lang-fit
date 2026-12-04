@@ -20,6 +20,8 @@
 !! * a4: continuation lexica for a5-type
 !! * a_eri: only eri 
 !! * a_e: for stems ending w -e: viime:viime, terve:terve
+!! * a_lu for adjectives/perf participes ending w -Nu/y, lukenu
+!! * a3_ttu for adjectives/perf participes ending w -tu/y, poljettu
 !! * a3: for 3-syll stems sopiva:sopiva
 !! * a3_VV: 3-syll stems with two (different) vowels; komea:komea
 !! * a4: continuation lexica for a5-type
