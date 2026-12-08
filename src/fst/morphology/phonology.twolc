@@ -31,6 +31,7 @@ i9:i      !!= * @CODE@ = plural-i of adjectives (kamalissa)
 i8:i      !!= * @CODE@ = past tense of verbs that drops in past antaa : anto
 p2:p t2:t k2:k    !!= * @CODE@ = always p t k !mettä > mettän etc
 t3:t  	  !!≈ * **@CODE@** = t participating in gradation, but not in t:s !t3 not in use? >>pitää vetää sietää hoitaa
+p3:p  	  !!≈ * **@CODE@** = t participating in gradation, but not in gemination
 k4:k      !!≈ * **@CODE@** = k to j in certain words
 t4:t      !!= * @CODE@  goes to 0 (ie rt goes to r) in imartelee : imarella
 n9:n      !!= * @CODE@ nouns that keep nn; juvanne
@@ -213,6 +214,11 @@ p:0 <=> [Vow|l|m|r] p _ Vow: WeakGrade ; ! tärppä : tärpän
 "p:v"
 !! **RULE: @RULENAME@**
 p:v <=> [Vow|l]   _ Vow:  WeakGrade ;
+        Vow r _ Vow WeakGrade ;
+
+"p3:v"
+!! **RULE: @RULENAME@**
+p3:v <=> [Vow|l]   _ Vow:  WeakGrade ;
         Vow r _ Vow WeakGrade ;
 
 !! **Tests:**
