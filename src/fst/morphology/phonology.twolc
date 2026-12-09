@@ -387,7 +387,7 @@ v:0 <=> Vow v _ Vow: [%^HMETA: |%^HMET2:] ;
                 Vow (%^WG:) (%>) [Vow|i2:] (%>) _ [l|m|n|r|v|%^N:] (Vow:)  [%^HMET2:] (%>) h: ; !aikoihnaan, saarnaahmaan !HÄR in h
                 Vow (%>) VowNotI _ j Vow: %^HMET2: (%>) h: ; ! aluohjaan !Vow (%>) VowNotI _ j Vow: %^HMET2: (%>) h: ;
         !!Rules for metathesis type two, position 4-6 (pe-se/mhaan OCH an-tah/maan öppen/sluten betonad + kort obetonad)
-                Vow+ Cns+ (Cns) Vow (%>) _ [j|l|m|n|r|v|%^N:] (Vow:) (%^WG:) %^HMET2: (%>)  h: :Vow :Vow ; !mostly nouns; elämhään/elähmään !Test j 10/3
+                Vow+ Cns+ (Cns) Vow (%>) _ [j|l|m|n|r|v|%^N:] (Vow:) (%^WG:) %^HMET2: (%>)  h: :Vow :Vow ; !mostly nouns; elämhään/elähmään 
                 Vow+ Cns+ Vow (%>) (%^WG:) %^HMET2: (%>) _ [l|m|n|r|v|%^N:] h: Vow Vow ;!mostly verbs; tulehmaan, neuvottelehmaan
         !!Rules for metathesis type two, position 4 (efter kort bet öppen syll + kort sonorantsluten stavelse; pe-sem-hään)
                 !![.#.|#] (Cns) Vow Cns Vow _ [l|m|n|r|v|%^N:] (Vow:) %^HMET2: %>  h: :Vow :Vow ; !nouns; elämhään/elähmään UTAN antahmaan
@@ -507,7 +507,7 @@ h:0 <=>        Vow [p|t|k]                  _ e WeakGrade ;
         Vow (%^WG:) (%>)  [Vow|i2:]  (%>) :h [l|m|n|r|v|%^N:] (Vow:) %^HMET2: %> _ ; !aikoihnaan, sairaahlaan 
         Vow (%>) VowNotI   :h j Vow: %^HMET2: %> _ ; !aluohjaan  Vow (%>) VowNotI   :h j Vow: %^HMET2: %> _ ;
 !!Rules for metathesis type two, position 4-6 (pe-se/mhaan OCH an-tah/maan öppen/sluten betonad + kort obetonad)
-        Vow+ Cns+ Vow (%>) :h [j|l|m|n|r|v|%^N:] (Vow:) (%^WG:) %^HMET2: (%>)  _ :Vow :Vow ; !mostly nouns; elämä, elämhään/elähmään !TEST j 10/3
+        Vow+ Cns+ Vow (%>) :h [j|l|m|n|r|v|%^N:] (Vow:) (%^WG:) %^HMET2: (%>)  _ :Vow :Vow ; !mostly nouns; elämä, elämhään/elähmään 
         Vow+ Cns+ Vow (%>) (%^WG:) %^HMET2: (%>) :h [l|m|n|r|v|%^N:] _ Vow Vow ; !mostly verbs; neuvotele>hmaan, tulehmaan, olehmaan
 !!Rules for metathesis type two, position 4 (efter kort bet öppen syll + kort sonorantsluten syll; pe-sem-hään, ju-te-lem-haan men ej antahmaan)
         !![.#.|#] (Cns) Vow Cns Vow :h [l|m|n|r|v|%^N:] (Vow:) %^HMET2: %>  _ :Vow :Vow ; !nouns; elämä, elämhään/elähmään !endast öppna stavelser
@@ -664,7 +664,7 @@ a:o <=> [.#.|#] Cns:* UnRndVow:+ ([u|i|i6:i|e|a]) Cns:+ (:Cns) (i) _ (%^WG:|%^A2
 "ä:e"
 !! **RULE: @RULENAME@**
 ä:e <=> _ %^AE: %^WG: %> t  ; 
-        _ %^AE: (%^WG:)* %> ; !adj comparative !TEST 30/7 med wg
+        _ %^AE: (%^WG:)* %> ; !adj comparative 
 
 
 !! ###  e rules
@@ -673,7 +673,7 @@ a:o <=> [.#.|#] Cns:* UnRndVow:+ ([u|i|i6:i|e|a]) Cns:+ (:Cns) (i) _ (%^WG:|%^A2
 !! **RULE: @RULENAME@** deletes *-e-* in LNR stems as well as before -i-
 e:0 <=>                                                   _ (WeakGrade) h %> e ; ! säkheen del before h in e stems
                                                           _ [%^HMETA: | %^HMET2:] ; 
-                                                          _ (ä:0) [%^HMETA: | %^HMET2:] %> h: %^V: i2: ; !TEST 24/2
+                                                          _ (ä:0) [%^HMETA: | %^HMET2:] %> h: %^V: i2: ;
                          [.#.|#:] Cns:* Vow:+ [h|l|n|r|t] _ %> t [%^A:|%^U:]; ! tulta, tultu
                            [.#.|#:] Cns:* Vow:+ [l|n|r] t _ %> t [%^A:|%^U:]; ! tulta, tultu
                               [.#.|#] Cns:* [Vow Vow|u] l _ %> t e n ; ! kielten, puolten
@@ -865,7 +865,7 @@ UnRndVow (Vow) (:h) Cns:+ a: [%^HMETA:|%^HMET2:] %> h: _ [:a|i] ; ! was: :i  **c
 "e copying for h metathesis"
 !! **RULE: @RULENAME@**
 %^V:e <=> e: [%^HMETA: | %^HMET2:] %> (h:)    _ [:e|:i] ;
-          e: (ä:0) [%^HMETA: | %^HMET2:] %> h: _ i2: ; !TEST 24/2
+          e: (ä:0) [%^HMETA: | %^HMET2:] %> h: _ i2: ; 
           e: (ä:0) [%^HMETA: | %^HMET2:] %> (h:) :e _    ;
           e         %>  (h)     _ [n|t|s|l|%>|.#.] ;
 
