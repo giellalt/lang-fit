@@ -770,6 +770,7 @@ erilainen:erilai anen_odd ;
 englantilainen:englantilai anen_odd ;
 norrlantilainen:norrlantilai anen_odd ;
 orienttilainen:orienttilai anen_odd ;
+pohjosmainen:pohjosmai anen_odd ;
 samallainen:samallai anen_odd ;
 tuollainen:tuollai anen_even ;
 tällainen:tällai anen_even ;

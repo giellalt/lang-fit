@@ -17,7 +17,7 @@
 LEXICON ProperNoun !!≈ * @CODE@
 Matarinki:Matarinki p_plc_1 ;
 Matarinki:Mata#rink2i p_plc_1 ; !variant form to get Matarinkissä etc
-Titaniiki:Titaniik2i p_plc_1 ;
+Titaniikki:Titaniikki p_plc_1 ;
 Trimppa-Rärrä:Trimppa-Rärrä p_mal_1 ;
 Rärrä:Rärrä p_mal_1 ;
 Kapteen% Wilén:Kapteen% Wilén p_mal_1 ;
@@ -648,6 +648,7 @@ Esaias:Esaia p_mal_ks ;
 Abia:Abia p_plc_1 ;
 Arabia:Arabia p_plc_1 ;
 Saudi-Arabia:Saudi-Arabia p_plc_1 ;
+Syyria:Syyria p_plc_3 ;
 Bessarabia:Bessarabia p_plc_1 ;
 Amphibia:Amphibia p_plc_1 ;
 Namibia:Namibia p_plc_1 ;
