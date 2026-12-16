@@ -11,6 +11,10 @@ mie+Pron+Pers+Sg:m 12pronsg ; !!≈ * @CODE@
 mie+Pron+Pers+Sg+Err/Orth:mä K ;
 sie+Pron+Pers+Sg:s 12pronsg ; !!  * ...
 hään+Pron+Pers+Sg:  haan_pron ;
+hään+Pron+Pers+Sg+All+Err/Orth: hänele # ;
+hään+Pron+Pers+Sg+All+Err/Orth: hänelle # ;
+hään+Pron+Pers+Sg+Ade+Err/Orth: hänelä # ;
+hään+Pron+Pers+Sg+Ade+Err/Orth: hänellä # ;
 se+Pron+Pers+Sg:  se_pron  ;
 met+Pron+Pers+Pl:me 123pronpl ;
 tet+Pron+Pers+Pl:te 123pronpl ;

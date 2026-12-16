@@ -84,6 +84,7 @@ käyttää:käyttä v1 ;
 !! v2 tryykätä
 hypätä:hyppä v2_ata_even ;  
 tryykätä:tryykkä v2_ata_even ; 
+turvata:turva v2_ata_even ;
 hourata:houra v2_ata_even ;
 
 
@@ -5343,6 +5344,7 @@ hillittää:hillittä v1_odd ;
 tillittää:tillittä v1_odd ;
 villittää:villittä v1_odd ;
 kyylittää:kyylittä v1_odd ;
+ylittää:ylittä v1_odd ;
 välittää:välittä v1_odd ;
 pehmittää:pehmittä v1_odd ;
 nimittää:nimittä v1_odd ;
