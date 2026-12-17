@@ -20,6 +20,7 @@
 !! * n3 = odd-syllabic ordinary nouns: hopea, ulvonta (NB: ulvonnoile but käräjille)
 !! * n3_ta = for 3-syll words ending with two different vowels not a/ä, like n3 EXCEPT sing partitive: huomio>huomiota
 !! * n3_asia = like n3 PLUS singular partitive -ta; asia > asiaa, asiata (= like n3_ta but both variants allowed)
+!! * n3_ia = for 3-syll words ending with two different vowels not a/ä, like n3 EXCEPT plur partitive: riivaaja>riivaajia
 !! * n3_ä2ö = odd-syllabic ordinary nouns with ä>ö-change in plural (tekijä:tekij>tekijöiltä)
 !! * n3_lma = odd-syll nouns with a-drop in pl. AND double-cns (cf. sanonta>sanonoissa): ohjelma>ohjelmissa
 
@@ -274,9 +275,10 @@ LEXICON x_e_pl
 
 
 LEXICON n_vehke
-+N: x_e ;
-+N+Cmp/SgNom: R ;
-+N+Cmp/SgGen:he%>en R ;
+!+N: x_e ;
+!+N+Cmp/SgNom: R ;
+!+N+Cmp/SgGen:he%>en R ;
+n_e ;
 +N+Sg+Gen:%>e n_PxK ; 
 +N+Sg+Ill:%>eshee n_PxK ; !vehkeesheen
 +N+Sg+Ill:%>esee n_PxK ; !vehkeeseen
@@ -292,8 +294,8 @@ LEXICON n_vehke
 
 +N+Pl+Nom:%>e t_PxK ; !
 +N+Pl+Gen:%>itte n_PxK ; !
-+N+Pl+Par:h%>ej^A   PxK ; !
-+N+Pl+Par:e%>it^A   PxK ; !
+!+N+Pl+Par:h%>ej^A   PxK ; !
++N+Pl+Par:%>it^A   PxK ; !
 +N+Pl+Ill:e%>i2shii n_PxK ; !
 +N+Pl+Ill:h%>ei2ssii n_PxK ; !
 +N+Pl+Ill:e%>i2ssii n_PxK ; !
@@ -376,6 +378,11 @@ LEXICON n3_pl
 !! **LEXICON @LEXNAME@**  haalarit
  +N: x3_pl ;
 
+LEXICON n3_ia
+!! **LEXICON @LEXNAME@**  riivaaja>riivaajia
+n3 ;
++N+Pl+Par:%>i2^A PxK ; 
+
 LEXICON x3
 !! **LEXICON @LEXNAME@**
  x3_sg ;
@@ -413,7 +420,6 @@ LEXICON x3_pl
  +Pl+Gen:%>i2tte n_PxK ;
  +Pl+Gen+Err/Orth:%>i2e n_PxK ;
  +Pl+Par:%>i2t^A PxK ; 
- +Pl+Par:%>i2t^A PxK ;
  +Pl+Ill:^HMETA%>h^Vi2 n_PxK ;
  +Pl+Ill:^HMET2%>h^Vi2 n_PxK ;
  +Pl+Ine:^WG%>i2ss^A PxK ;

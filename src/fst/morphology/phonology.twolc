@@ -17,7 +17,7 @@ A B C D E F G H I J K L M N O P Q R S T U V W X Y Z Å Ä Ö Æ Ø
 %^WG:0    !!= * @CODE@ = weak grade
 %^E2I:0   !!= * @CODE@ = kiele- > kieli
 %^HMETA:0 !!= * @CODE@ = vow metathesis for ill (sauna+haan > saunhaan)
-%^HMET2:0 !!= * @CODE@ = vow metathesis for sauhnaan etc (sauna+haan > sauhnaan)
+%^HMET2:0 !!= * @CODE@ = vow metathesis type 2 for sauhnaan etc (sauna+haan > sauhnaan)
 %^AE:0    !!= * @CODE@ = a to e in otta- > otethaan
 %^IDEL:0  !!= * @CODE@ = trigger to delete i 
 %>        !!= * @CODE@ = suffix boundary
@@ -30,7 +30,6 @@ i6:i      !!= * @CODE@ = i that doesn't change/drop (aika) and doesn't lead to i
 i9:i      !!= * @CODE@ = plural-i of adjectives (kamalissa)
 i8:i      !!= * @CODE@ = past tense of verbs that drops in past antaa : anto
 p2:p t2:t k2:k    !!= * @CODE@ = always p t k !mettä > mettän etc
-t3:t  	  !!≈ * **@CODE@** = t participating in gradation, but not in t:s !t3 not in use? >>pitää vetää sietää hoitaa
 p3:p  	  !!≈ * **@CODE@** = t participating in gradation, but not in gemination
 k4:k      !!≈ * **@CODE@** = k to j in certain words
 t4:t      !!= * @CODE@  goes to 0 (ie rt goes to r) in imartelee : imarella
@@ -66,7 +65,7 @@ Vow            = FrontVowel BackVowel ArchiVowel SomeVowel ;         !!= * @CODE
 ArchiCns       = %^N ;                                               !!= * @CODE@
 LNRM           = l n r m ;                                           !!= * @CODE@
 SurfaceCns     = b c d đ f g h j k l m n p q r s š t v w x z ;       !!= * @CODE@
-Cns            = SurfaceCns ArchiCns p2 t2 t3 t4 k2 k4 ’ ;                !!= * @CODE@ testing with ’ 2019 for saa’a.
+Cns            = SurfaceCns ArchiCns p2 t2 t4 k2 k4 ’ ;                !!= * @CODE@ testing with ’ 2019 for saa’a.
 Segment        = Vowel Cns ;                                         !!= * @CODE@
 NonFront       = BackVowel ArchiVowel ArchiCns SomeVowel Cns NeutralVowel Dummy ;  !!= * @CODE@ 
 NonLNR         = b c d đ f g h j k m p q s š t v w x z ;       !!= * @CODE@
@@ -102,11 +101,11 @@ f:0 <=> Vow f _ Vow: [%^HMETA: |%^HMET2:] ;
 !€ s o f f:0 a:0 ^HMETA:0 > h ^V:a ^V:a n
 
 
-!! ### j rules
-"j:0"
-!! **RULE: @RULENAME@**
-j:0 <=> Vow j _ Vow: [%^HMETA: |%^HMET2:] ;
-            l _ e: %^E2I:0 ;
+!!! ### j rules !needed??
+!"j:0"
+!!! **RULE: @RULENAME@**
+! j:0 <=> Vow j _ Vow: [%^HMETA: |%^HMET2:] ; 
+           ! l _ e: %^E2I:0 ; 
 
 
 !! ### k rules
@@ -131,8 +130,7 @@ k:0 <=> [Vow|l|n|r] k _ Vow:        WeakGrade ; ! Quant Grad
           Vow   [l|r] _ [VowelNotEI | a: %^AE:0]  WeakGrade ; !alkaa>aletaan
               Vow h k _ Vow         WeakGrade ;
            Vow  h _ Vow         WeakGrade ; !vehke>vehettä
-!          [Vow - e] h _ Vow         WeakGrade ;
-!               Vow h _ Vow         WeakGrade ; ! vehe men kehjetä !!
+
 
 !! **Tests:**
 
@@ -140,25 +138,24 @@ k:0 <=> [Vow|l|n|r] k _ Vow:        WeakGrade ; ! Quant Grad
 !€ j o h k:0 e ^WG:0
 !€ ä ä k k:0 ä:0 ^HMETA:0 > h ^V:ä ^V:ä n
 !€ v a i k:0 e ^WG:0 > t ^A:a
+!€ v e h k:0 e ^WG:0 > t ^A:a
 
 "k:j"
 !! **RULE: @RULENAME@**
 k:j <=> Vow [l|r] _ [:i|e]  WeakGrade ;   ! syljen 
         Vow [l|r] _ Vow:0  WeakGrade %> :i ; ! syljin
-        ![#|.#.] r e i _ Vow: (%^WG:) %> ; !reikä, reijän FLER!
-        i6:i _ Vow: (%^AE:0) %^WG: ; !reikä, reijän FLER!
-	! e h _ [e:|i:] ;
+        i6:i _ Vow: (%^AE:0) %^WG: ; !for aika>aijan, hoito>hoijon 
+
 
 "k4:j"
 !! **RULE: @RULENAME@**
 k4:j <=> Vow _ Vow: %^WG: ;   ! reijän
-         h   _ Vow: %^WG: ;     ! kehjetä
+         h   _ Vow: %^WG: ;     ! kehjetä:kehk4e, lohjeta:lohk4e etc 
 
 !! **Tests:**
 !€ s y l k:j e ^WG:0 > n
 !€ k e h k4:j e ^WG:0 > t ^A:ä
-!€ v e h k:0 e ^WG:0
- ! k:0?
+
  
 "k:v"
 !! **RULE: @RULENAME@**
@@ -918,13 +915,4 @@ UnRndVow (Vow) (:h) Cns:+ a: [%^HMETA:|%^HMET2:] %> h: _ [:a|i] ; ! was: :i  **c
 
 
 
-!t:0 
-!		  :e %> _ %^A: ; ! hanhea -- rather two classes
-!        [.#.|#:] Cns:* Vow:+ Cns:+ Vow:+ [l|n|r] _ Vow:+ WeakGrade ; ! imarela : imartelen
-!       Vow:+ Cns:+ i t     _ Vow:+     WeakGrade ; ! esitellä
-!       VowNotI (h)      _ [a|e|o|u] WeakGrade ; ! katu : kaun
-!       VowNotI        t _ e: h %> e           ;
-!      [VowNotI|l|n|r] t _ Vow:      WeakGrade ; ! motti Quant Grad. Note h!
 
-!"maa-aalto"
-!%#:%- <=> VV _ VV ; where VV in Vow ;

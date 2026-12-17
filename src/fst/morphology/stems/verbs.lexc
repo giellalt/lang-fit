@@ -2397,7 +2397,7 @@ vaistoa:vaisto v1 ;
 liistoa:liisto v1 ;
 pirstoa:pirsto v1 ;
 kattoa:katt2o v1 ;
-ylönkattoa:ylönkatto v1 ;
+ylönkattoa:ylön#katt2o v1 ;
 meittoa:meitto v1 ;
 plittoa:plitto v1 ;
 flinttoa:flintto v1 ;
