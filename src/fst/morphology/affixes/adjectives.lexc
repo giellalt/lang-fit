@@ -14,14 +14,14 @@
 !! * a1_hyva: only hyvä (parempi paremmin)
 !! * a1_pitka: only pitkä (pitempi etc)
 !! * a_e: for stems ending w -e: viime:viime, terve:terve
+!! * a2_ttu for adjectives/perf participes w 2-syll-stem ending w -tu/y, tietty etc
 !! * a3: for 3-syll stems sopiva:sopiva
-!! * a3_ttu: a1 plus plural partitive -ta; 3-syll-stem suosittu
+!! * a3_ttu for adjectives/perf participes w 3-syll-stem ending w -tu/y, poljettu, suosittu
 !! * a3_VV: 3-syll stems with two (different) vowels; komea:komea
 !! * a4: continuation lexica for a5-type
 !! * a_eri: only eri 
 !! * a_e: for stems ending w -e: viime:viime, terve:terve
 !! * a_lu for adjectives/perf participes ending w -Nu/y, lukenu
-!! * a3_ttu for adjectives/perf participes ending w -tu/y, poljettu
 !! * a3: for 3-syll stems sopiva:sopiva
 !! * a3_VV: 3-syll stems with two (different) vowels; komea:komea
 !! * a4: continuation lexica for a5-type
@@ -530,6 +530,34 @@ LEXICON a3_ttu
 
 +A+Comp+Sg+Nom:^WG%>mpi K ;
 +A+Comp+Pl+Nom:^WG%>mmat K ;
++A+Superl+Sg+Nom:^WG%>i5n # ;
++A+Superl+Pl+Nom:^WG%>i5m^At # ;
+
+LEXICON a2_ttu 
+!! **LEXICON @LEXNAME@** k
++A+Sg+Nom: R ;
++A+Sg+Gen:^WG%>n R ;
++A: x4_sg ; 
++A+Sg+Nom: PxK ; ! 
++A+Sg+Par:%>^A   PxK ; ! 
++A+Sg+Par+Err/Orth:%>t^A PxK ; !
++A+Pl+Nom:^WG%> t_PxK ;
++A+Pl+Gen:^WG%>itte n_PxK ; !
++A+Pl+Gen:%>je n_PxK ; !
++A+Pl+Par:%>j^A PxK ; 
++A+Pl+Par:%>it^A PxK ; 
++A+Pl+Ill:^HMETA%>h^Vi9 n_PxK ; 
++A+Pl+Ine:^WG%>i9ss^A PxK ;
++A+Pl+Ela:^WG%>i9st^A PxK ;
++A+Pl+All:^WG%>i9le PxK ; 
++A+Pl+Ade:^WG%>i9l^A PxK ;
++A+Pl+Abl:^WG%>i9lt^A PxK ;
++A+Pl+Tra:%>i9 TRA ;
++A+Pl+Ess:%>i9n^A PxK ;
++A+Pl+Abe:%>i9tt^A PxK ;
+
++A+Comp+Sg+Nom:^WG%>mpi K ;
++A+Comp+Pl+Nom:^WG%>m^At K ;
 +A+Superl+Sg+Nom:^WG%>i5n # ;
 +A+Superl+Pl+Nom:^WG%>i5m^At # ;
 

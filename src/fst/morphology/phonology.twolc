@@ -170,7 +170,6 @@ k:v <=> [u|y] _ [y|u] WeakGrade ;
 "l:0"
 l:0 <=> Vow l _ Vow: [%^HMETA: |%^HMET2:| h %> e ] ; !No dubbel-cons before h
         :Vow (%^WG:) (%>) i2: (%>) l _ [%^A:|e] ; !ämmäkölle>ämmäköile, 
-!       :Vow :Vow (%^WG:) %> l _ [%^A:|e] [.#.|#]; ! hopeale
         [#|.#.] (Cns) Vow+ Cns+ Vow+ _ t:l ; !uskaltaa >uskalan 
         Vow Vow _ t:l ; !huolto>huolon
 
@@ -181,9 +180,6 @@ l:0 <=> Vow l _ Vow: [%^HMETA: |%^HMET2:| h %> e ] ; !No dubbel-cons before h
 m:0 <=> Vow m _ Vow: [%^HMETA: |%^HMET2:] ;
         [#|.#.] (Cns) Vow+ Cns+ Vow+ _ p:m ; !two syll + mm >m 
         Vow Vow _ p:m ; 
-
-
-
 
 
 !! ### n rules
@@ -226,12 +222,10 @@ p:m <=> Vow m _ Vow: WeakGrade ;
 
 
 !! ### r rules
+
 !! **RULE: @RULENAME@**
 "r:0"
 r:0 <=>                 Vow r _ Vow: [%^HMETA: |%^HMET2:] ;
-! [#|.#.] (Cns) Vow+ Cns+ Vow+ _ t:r :Vow ; !ymmärtää>ymmärän
-! [#|.#.] (Cns) Vow Vow _ t:r Vow %^WG:0 ; ! siirtyä > mie siiryn
-!                     Vow Vow _ t:r :Vow WeakGrade ; !suorto>suoron
 
 !€ y m m ä r t4:0 ä ^WG:0 > n
 
@@ -275,7 +269,6 @@ t:0 <=>  Vow ([l|n|r]) t _ Vow:+ [%^IDEL:0 %> e %^WG:0 | WeakGrade | (Cns:) (Wea
              Vow [t|t2:] _ e: (%^WG:)  h     %> Vow       ; ! tth > th
              Vow  (Cns)  _ [t|t2:] Vow: [%^HMETA: | %^HMET2:] ; !mettä>methään
              i6: _ Vow WeakGrade ; !hoito>hoion
-         ![u|a] u        _   [a|e]   WeakGrade [%> :Vow - :i|Cns:] ; ! huutaa>huua, (kausi>)kaute>kauessa !ändrar till Vow för att få tauin
 
 
 !! **Tests:**
@@ -323,7 +316,6 @@ t:n <=> (Cns:*) Vow:+  [n:|n9:n] (%>) _ :Vow  WeakGrade ; ! kanta : kannan !Chan
 !! **Tests:**
 
 !€ k a n t:n a ^WG:0 > n
-
 !€ k u n t:n a:0 ^WG:0 > i2:i > s t ^A:a 
 
 
@@ -339,9 +331,7 @@ t:r <=>  Vow:+ r: _ :Vow (Cns) WeakGrade ; ! kerta : kerran , jukertel - jukerre
 
 !! **Tests:**
 !€ v e t:s e:i ^E2I:0
-
 !€ v e r e:i ^E2I:0
-
 !€ v a r t:s e:i ^E2I:0
 
 !"t:v"
@@ -353,7 +343,6 @@ t:r <=>  Vow:+ r: _ :Vow (Cns) WeakGrade ; ! kerta : kerran , jukertel - jukerre
 "v:0"
 !! **RULE: @RULENAME@**
 v:0 <=> Vow v _ Vow: [%^HMETA: |%^HMET2:] ;
-
 
 
 
@@ -392,10 +381,6 @@ v:0 <=> Vow v _ Vow: [%^HMETA: |%^HMET2:] ;
                 
 
 
-
-
-!uit-mac-443:lang-fit ttr000$ cat misc/freebound.list |grep '^.m[lnrv][aeiouyäö]$'|cut -c2,3|sort|uniq
-
 "Gemination 0:j"
 !! **RULE: @RULENAME@**
 0:j <=> [.#.|#] Cns:* Vow j _  :a (Dummy:) %> (h) :a ;   ! [:a|i2:|%^V:] ;
@@ -423,10 +408,9 @@ v:0 <=> Vow v _ Vow: [%^HMETA: |%^HMET2:] ;
 
 "Gemination 0:l"
 !! **RULE: @RULENAME@**
-0:l <=> [.#.|#] Cns:* Vow l _  :a (Dummy:*) %> (h) :a ;   ! [:a|i2:|%^V:] ;
+0:l <=> [.#.|#] Cns:* Vow l _  :a (Dummy:*) %> (h) :a ;   
         [.#.|#] Cns:* Vow l _  :e (Dummy:) %> (h) :e ;
         [.#.|#] Cns:* Vow l _  :i (Dummy:) %> (h) :i ;
-!        [.#.|#] Cns:* Vow l _ i:  (Dummy:) %>  h  :i :i ;
         [.#.|#] Cns:* Vow l _ o   (Dummy:) %> (h) :o ;
         [.#.|#] Cns:* Vow l _  :u (Dummy:) %> (h) :u ;
         [.#.|#] Cns:* Vow l _  :y (Dummy:) %> (h) :y ;
@@ -438,7 +422,7 @@ v:0 <=> Vow v _ Vow: [%^HMETA: |%^HMET2:] ;
 
 "Gemination 0:m"
 !! **RULE: @RULENAME@**
-0:m <=> [.#.|#] Cns:* Vow m _  :a (Dummy:) %> (h) :a ;   ! [:a|i2:|%^V:] ;
+0:m <=> [.#.|#] Cns:* Vow m _  :a (Dummy:) %> (h) :a ;   
         [.#.|#] Cns:* Vow m _  :e (Dummy:) %> (h) :e ;
         [.#.|#] Cns:* Vow m _  :i (Dummy:) %> (h) :i ;
         [.#.|#] Cns:* Vow m _ o   (Dummy:) %> (h) :o ;
@@ -449,8 +433,7 @@ v:0 <=> Vow v _ Vow: [%^HMETA: |%^HMET2:] ;
 
 "Gemination 0:n"
 !! **RULE: @RULENAME@**
-0:n <=> [.#.|#] Cns:* Vow n _  :a (Dummy:) %> (h) :a ;   ! [:a|i2:|%^V:] ;
-!     [.#.|#] Cns:* Vow n _ a:  (Dummy:) %> (h) :a :a ;  ! [:a|i2:|%^V:] ; 
+0:n <=> [.#.|#] Cns:* Vow n _  :a (Dummy:) %> (h) :a ;   
         [.#.|#] Cns:* Vow n _  :e (Dummy:) %> (h) :e ;
         [.#.|#] Cns:* Vow n _  :i (Dummy:) %> (h) :i ;
         [.#.|#] Cns:* Vow n _ o   (Dummy:) %> (h) :o ;
@@ -461,7 +444,7 @@ v:0 <=> Vow v _ Vow: [%^HMETA: |%^HMET2:] ;
 
 "Gemination 0:p"
 !! **RULE: @RULENAME@**
-0:p <=> [.#.|#] Cns:* Vow p _  :a (Dummy:) %> (h) [:a | i5:] ;   ! [:a|i2:|%^V:] ;
+0:p <=> [.#.|#] Cns:* Vow p _  :a (Dummy:) %> (h) [:a | i5:] ;   
         [.#.|#] Cns:* Vow p _  :e (Dummy:) %> (h) [:e | i5:] ;
         [.#.|#] Cns:* Vow p _  :i (Dummy:) %> (h) [:i | i5:] ;
         [.#.|#] Cns:* Vow p _ o   (Dummy:) %> (h) [:o | i5:] ;
@@ -472,7 +455,7 @@ v:0 <=> Vow v _ Vow: [%^HMETA: |%^HMET2:] ;
 
 "Gemination 0:s"
 !! **RULE: @RULENAME@**
-0:s <=> [.#.|#] Cns:* Vow s _  :a (Dummy:) %> (h) [:a | i5:] ;   ! [:a|i2:|%^V:] ;
+0:s <=> [.#.|#] Cns:* Vow s _  :a (Dummy:) %> (h) [:a | i5:] ;   
         [.#.|#] Cns:* Vow s _  :e (Dummy:) %> (h) [:e | i5:] ;
         [.#.|#] Cns:* Vow s _  :i (Dummy:) %> (h) [:i | i5:] ;
         [.#.|#] Cns:* Vow s _ o   (Dummy:) %> (h) [:o | i5:] ;
@@ -482,7 +465,6 @@ v:0 <=> Vow v _ Vow: [%^HMETA: |%^HMET2:] ;
         [.#.|#] Cns:* Vow s _  :ö (Dummy:) %> (h) [:ö | i5:] ;
 
 !! **Tests:**
-
 
 
 
@@ -513,7 +495,6 @@ h:0 <=>        Vow [p|t|k]                  _ e WeakGrade ;
 
 
 ! rasta^HMETA>h^Vn
-
 ! issoon, sillhoon <== check this.
 
 
@@ -567,7 +548,6 @@ h:0 <=>        Vow [p|t|k]                  _ e WeakGrade ;
 
 !!€ k u v 0:v a:0 ^HMETA:0 > h i i n !incorrect rule check!
 
-
 !! ### Assimilation rules
 
 !! These are assimilation rules for *n* on suffix borders of LNRS consonant stems.
@@ -598,8 +578,6 @@ h:0 <=>        Vow [p|t|k]                  _ e WeakGrade ;
 !! **RULE: @RULENAME@**
 %^N:s <=> s %> _ %^U: (t) ; ! kussut, pessyt
  !         s %> _ e ;      ! kusseet (?)
-
-	  
 
 
 !! ## Vowel change rules: a - ä - e - i - o - ö - u - y
@@ -737,7 +715,6 @@ i8:0 <=> :Vow Cns:+ [:o|u|y] %> _ [.#.|%>] ; !added u for tuntua>tuntu, y for k�
 
 
 
-
 !! **Tests:**
 
 
@@ -777,11 +754,9 @@ o:0 <=> _ [%^HMETA: | %^HMET2:] ;  ! deletion before metathesis h
 u:0 <=> [Cns|.#.|#] Vow (Cns) Cns _ %^HMETA: ;           ! before metathesis h
         [Cns|.#.|#]               _ [o|u] %> [i2:|i3:|i4:|i5:] ; ! tuoda : toi, luu : luissa
                                   _ [%^HMETA: | %^HMET2:] ; !kruunu, kruuhnuun
- !       u  _    %> [i2:|i3:|i4:|i5:] ; !shortening before i
+
 
 !! **Tests:**
-
-
 
 
 !! ###  y rules
@@ -793,8 +768,6 @@ y:0 <=> [Cns|.#.|#] Vow (Cns) Cns _ %^HMETA: ;         ! deletion before h-metat
                                   _ [%^HMETA: | %^HMET2:] ;
 
 !! **Tests:**
-
-
 
 
 

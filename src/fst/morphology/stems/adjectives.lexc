@@ -14,9 +14,9 @@
 !! * a_eri: only eri 
 !! * a_e: for stems ending w -e: viime:viime, terve:terve
 !! * a_lu for adjectives/perf participes ending w -Nu/y, lukenu
-!! * a3_ttu for adjectives/perf participes ending w -tu/y, poljettu
+!! * a2_ttu for adjectives/perf participes w 2-syll-stem ending w -tu/y, tietty etc
+!! * a3_ttu for adjectives/perf participes w 3-syll-stem ending w -tu/y, poljettu, suosittu
 !! * a3: for 3-syll stems sopiva:sopiva
-!! * a3_ttu: a1 plus plural partitive -ta; 3-syll-stem suosittu
 !! * a3_VV: 3-syll stems with two (different) vowels; komea:komea
 !! * a4: continuation lexica for a5-type
 !! * a5_nuori: nuori:nuore (like kieli>kieltä; pointing to x5)
@@ -1986,43 +1986,43 @@ paperhiinmaalattu:paperhiin#maalattu a3_ttu ;
 papehriinmaalattu:papehriin#maalattu a3_ttu ;
 ulkokullattu:ulko#kullattu a3_ttu ;
 rikkinaulattu:rikki#naulattu a3_ttu ;
-puuhunnaulattu:puuhunnaulattu a3_ttu ;
-hyvinkammattu:hyvinkammattu a3_ttu ;
+puuhunnaulattu:puuhun#naulattu a3_ttu ;
+hyvinkammattu:hyvin#kammattu a3_ttu ;
 liipattu:liipattu a3_ttu ;
-kovaksipumpattu:kovaksipumpattu a3_ttu ;
-täythöönpumpattu:täythöönpumpattu a3_ttu ;
-ylöspumpattu:ylöspumpattu a3_ttu ;
+kovaksipumpattu:kovaksi#pumpattu a3_ttu ;
+täythöönpumpattu:täythöön#pumpattu a3_ttu ;
+ylöspumpattu:ylös#pumpattu a3_ttu ;
 ympattu:ympattu a3_ttu ;
 teprimeerattu:teprimeerattu a3_ttu ;
-eksamineerattu:eksamineerattu a1_ta ;
+eksamineerattu:eksamineerattu a2_ttu ;
 impuneerattu:impuneerattu a3_ttu ;
 stasuneerattu:stasuneerattu a3_ttu ;
-kaseerattu:kaseerattu a1_ta ;
+kaseerattu:kaseerattu a2_ttu ;
 alkoholiseerattu:alkoholiseerattu a3_ttu ;
-fikseerattu:fikseerattu a1_ta ;
+fikseerattu:fikseerattu a3_ttu ;
 kiinitarrattu:kiinitarrattu a3_ttu ;
 passattu:passattu a3_ttu ;
 väärintavattu:väärintavattu a3_ttu ;
 poljettu:poljettu a3_ttu ;
 vinhoonpoljettu:vinhoonpoljettu a3_ttu ;
 suljettu:suljettu a3_ttu ;
-sisälesuljettu:sisälesuljettu a3_ttu ;
-vastarakennettu:vastarakennettu a1_ta ;
+sisälesuljettu:sisäle#suljettu a3_ttu ;
+vastarakennettu:vasta#rakennettu a2_ttu ;
 tunnettu:tunnettu a3_ttu ;
 nuijalatapettu:nuijalatapettu a3_ttu ;
-kasvatettu:kasvatettu a1_ta ;
-opetettu:opetettu a1_ta ;
-vasthaanotettu:vasthaanotettu a3_ttu ;
-ylösotettu:ylösotettu a3_ttu ;
+kasvatettu:kasvatettu a2_ttu ;
+opetettu:opetettu a2_ttu ;
+vasthaanotettu:vasthaan#otettu a3_ttu ;
+ylösotettu:ylös#otettu a3_ttu ;
 luotettu:luotettu a3_ttu ;
-pääleluotettu:pääleluotettu a3_ttu ;
+pääleluotettu:pääle#luotettu a3_ttu ;
 kastettu:kastettu a3_ttu ;
-ahistettu:ahistettu a1_ta ;
+ahistettu:ahistettu a2_ttu ;
 ostettu:ostettu a3_ttu ;
-yliarvostettu:yliarvostettu a1_ta ;
-mukhaanluettu:mukhaanluettu a3_ttu ;
+yliarvostettu:yli#arvostettu a2_ttu ;
+mukhaanluettu:mukhaan#luettu a3_ttu ;
 salvettu:salvettu a3_ttu ;
-kuolemhaantuomittu:kuolemhaantuomittu a3_ttu ;
+kuolemhaantuomittu:kuolemhaan#tuomittu a3_ttu ;
 kuorittu:kuorittu a3_ttu ;
 vasittu:vasittu a3_ttu ;
 kranttu:kranttu ax ;
@@ -2032,10 +2032,10 @@ nilottu:nilottu a3_ttu ;
 kirottu:kirottu a3_ttu ;
 vastaleivottu:vastaleivottu a3_ttu ;
 läpiammuttu:läpiammuttu a3_ttu ;
-harvaasuttu:harvaasuttu a1_ta ;
-tuttu:tuttu a1_ta ;
+harvaasuttu:harvaasuttu a2_ttu ;
+tuttu:tuttu a2_ttu ;
 muu:muu ax ;
-pieniv:pieniv ax ;
+!pieniv:pieniv ax ; !CHECK
 lyhy:lyhy ax ;
 häijy:häijy ax ;
 jylkky:jylkky ax ;
@@ -2060,14 +2060,14 @@ puolimääny:puolimääny a_lu ;
 kesy:kesy ax ;
 varhainkypsy:varhainkypsy ax ;
 höpsy:höpsy ax ;
-kotonatehty:kotonatehty ax ;
-pahonpietty:pahonpietty ax ;
-tietty:tietty ax ;
-vastakeitetty:vastakeitetty a3_ttu ;
-vastaniitetty:vastaniitetty a3_ttu ;
-puulalämmitetty:puulalämmitetty ax ;
-käsinveistetty:käsinveistetty a3_ttu ;
-vastapäälystetty:vastapäälystetty ax ;
+kotonatehty:kotonatehty a2_ttu ;
+pahonpietty:pahonpietty a2_ttu ;
+tietty:tietty a2_ttu ;
+vastakeitetty:vasta#keitetty a3_ttu ;
+vastaniitetty:vastan#iitetty a3_ttu ;
+puulalämmitetty:puula#lämmitetty a2_ttu ;
+käsinveistetty:käsin#veistetty a3_ttu ;
+vastapäälystetty:vasta#päälystetty a2_ttu ;
 käytetty:käytetty a3_ttu ;
 vastapyyetty:vastapyyetty a3_ttu ;
 kristitty:kristitty a3_ttu ;
